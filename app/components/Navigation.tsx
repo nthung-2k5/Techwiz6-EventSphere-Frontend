@@ -25,6 +25,7 @@ export function Navigation() {
         menuItems = [
             { key: "home", label: <Link to="/">Home</Link> },
             { key: "events", label: <Link to="/events">Events</Link> },
+            { key: "competition-guide", label: <Link to="/competition-guide">KHKT Guide</Link> },
             { key: "login", label: <Link to="/login">Login</Link> },
             { key: "register", label: <Link to="/register">Register</Link> },
         ];
@@ -33,6 +34,7 @@ export function Navigation() {
             { key: "home", label: <Link to="/">Home</Link> },
             { key: "events", label: <Link to="/events">Events</Link> },
             { key: "dashboard", label: <Link to="/dashboard">Dashboard</Link> },
+            { key: "competition-guide", label: <Link to="/competition-guide">KHKT Guide</Link> },
             { key: "profile", label: <Link to="/profile">Profile</Link> },
             {
                 key: "logout",
@@ -53,6 +55,7 @@ export function Navigation() {
             { key: "home", label: <Link to="/">Home</Link> },
             { key: "events", label: <Link to="/events">Events</Link> },
             { key: "dashboard", label: <Link to="/dashboard">Organizer Dashboard</Link> },
+            { key: "competition-guide", label: <Link to="/competition-guide">KHKT Guide</Link> },
             { key: "profile", label: <Link to="/profile">Profile</Link> },
             {
                 key: "logout",
